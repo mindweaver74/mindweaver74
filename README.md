@@ -9,7 +9,7 @@
 
 **▶ 지금 플레이: https://mindweaver74.github.io/Jutopia/**
 
-퇴근 후 시간을 쪼개 하나둘 만든 게임이 어느새 **16종**이 되었습니다.
+퇴근 후 시간을 쪼개 하나둘 만든 게임이 어느새 **17종**이 되었습니다.
 슈팅부터 리듬, 퍼즐, 무한런까지 — 출퇴근길 한 손 플레이에 최적화되어 있습니다.
 
 | 게임 | 장르 | 한 줄 소개 |
@@ -30,6 +30,7 @@
 | [🔢 숫자 합치기](https://mindweaver74.github.io/puzzle2048/) | 퍼즐 | 밀고 합쳐서 더 큰 숫자로 |
 | [🟦 블록 블라스트](https://mindweaver74.github.io/blockblast/) | 블록 퍼즐 | 드래그로 블록을 놓고 줄을 완성하면 사라진다! |
 | [🐍 뱀 키우기](https://mindweaver74.github.io/snake/) | 스네이크 | 먹이를 먹을수록 길어지는 클래식 스네이크! |
+| [🎨 컬러 플로우](https://mindweaver74.github.io/flowcolor/) | 색깔 채우기 퍼즐 | 같은 색을 이어 격자를 꽉 채우면 클리어! |
 
 ## 🛠️ 도구
 
