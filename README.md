@@ -33,6 +33,7 @@
 | [🎨 컬러 플로우](https://mindweaver74.github.io/flowcolor/) | 색깔 채우기 퍼즐 | 같은 색을 이어 격자를 꽉 채우면 클리어! |
 | [🔴 숫자 하나 굴리기](https://mindweaver74.github.io/number-roll/) | 원버튼 아케이드 | 탭 한 번으로 점프! 파이프를 통과해 숫자를 키워라 |
 | [➡️ 화살표 비우기](https://mindweaver74.github.io/arrow-clear/) | 화살표 퍼즐 | 막히지 않은 화살표를 탭해 판을 싹 비워라! 매일 새로운 챌린지 |
+| 🟧 블록 빼내기 **(NEW)** | 블록 밀기 퍼즐 | [플레이](https://mindweaver74.github.io/block-slide) |
 
 ## 🛠️ 도구
 
